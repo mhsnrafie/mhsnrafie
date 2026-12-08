@@ -849,7 +849,7 @@ def build_scores():
         y += 38
 
     p.append(pixel_text(500, 302, "SELF-REPORTED TELEMETRY / NOT A LEADERBOARD", 2,
-                        DIM2, anchor="center"))
+                        DIM, anchor="center"))
 
     body = "".join(p)
     body += crt_overlay(W, H, screen)
@@ -873,12 +873,14 @@ def build_continue():
                         shadow=[(0, 4, "#000000", 0.9), (4, 0, MAGENTA, 0.35),
                                 (-4, 0, CYAN, 0.35)]))
 
-    # coin
+    # coin: dark gold rim, bright face, engraved "$"
     cx, cy = 344, 126
-    p.append(pixel_circle(cx, cy, 20, 4, YELLOW))
-    p.append(pixel_circle(cx, cy, 16, 4, "#C89232"))
-    p.append(pixel_circle(cx, cy, 13, 4, YELLOW))
-    p.append(pixel_text(cx - 8, cy - 8, "$", 2, "#5C3A08"))
+    p.append(pixel_circle(cx, cy, 23, 4, "#8A5C14"))
+    p.append(pixel_circle(cx, cy, 19, 4, "#C89232"))
+    p.append(pixel_circle(cx, cy, 15, 4, YELLOW))
+    p.append(pixel_text(cx, cy - 11, "$", 3, "#7A5210", anchor="center"))
+    p.append(rect(cx - 10, cy - 8, 3, 3, "#FFF0B0", 0.9))
+    p.append(rect(cx - 7, cy - 11, 3, 3, "#FFF0B0", 0.75))
 
     p.append(pixel_text(390, 114, "INSERT COIN", 3, YELLOW, css="blink"))
     p.append(pixel_text(500, 168, "OPEN A VOX CHANNEL / ISSUE A TRANSMISSION", 2,
