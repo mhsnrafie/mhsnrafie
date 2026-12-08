@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-label="Unit dossier: Mohsen Rafie, systems engineer">
+  <title>Unit dossier</title>
+  <defs>
+    <linearGradient id="bgD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070b10"/>
+      <stop offset="1" stop-color="#05080b"/>
+    </linearGradient>
+    <linearGradient id="steelD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaf4ff"/>
+      <stop offset="1" stop-color="#9fb6ca"/>
+    </linearGradient>
+    <linearGradient id="emberD" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4d00"/>
+      <stop offset="0.6" stop-color="#ff8a1f"/>
+      <stop offset="1" stop-color="#ffc46b"/>
+    </linearGradient>
+    <linearGradient id="cyanD" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e7f92"/>
+      <stop offset="1" stop-color="#24d3ee"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2c3c"/>
+      <stop offset="1" stop-color="#0b1219"/>
+    </linearGradient>
+    <radialGradient id="glowD" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff6a00" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#ff6a00" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridD" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 H0 V40" fill="none" stroke="#121e28" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="430" fill="url(#bgD)"/>
+  <rect width="1000" height="430" fill="url(#gridD)" opacity="0.5"/>
+  <ellipse cx="180" cy="210" rx="290" ry="230" fill="url(#glowD)"/>
+  <rect x="1" y="1" width="998" height="428" fill="none" stroke="#1b2a38"/>
+  <path d="M1 52 V1 H52" fill="none" stroke="#ff7a18" stroke-width="3"/>
+  <path d="M948 1 H999 V52" fill="none" stroke="#ff7a18" stroke-width="3"/>
+
+  <rect x="26" y="26" width="304" height="378" fill="#070c11" stroke="#1b2a38"/>
+  <g transform="translate(178,196)">
+    <circle r="104" fill="none" stroke="#1c2c3c" stroke-dasharray="4 8"/>
+    <polygon points="0,-104 90,-52 90,52 0,104 -90,52 -90,-52" fill="none" stroke="#24374a"/>
+    <path d="M0 -74 L26 -62 L36 -30 L34 6 L22 30 L0 40 L-22 30 L-34 6 L-36 -30 L-26 -62 Z" fill="url(#plate)" stroke="#ff7a18" stroke-width="1.6"/>
+    <path d="M-30 -6 L30 -6 L20 8 L-20 8 Z" fill="#05090d" stroke="#24d3ee" stroke-width="1.4"/>
+    <path d="M-14 -2 H14" stroke="#24d3ee" stroke-width="3" opacity="0.9"/>
+    <path d="M-24 20 H24" stroke="#ff7a18" stroke-width="2" opacity="0.55"/>
+    <path d="M0 26 V40" stroke="#24374a" stroke-width="3"/>
+    <path d="M-52 -20 L-40 -16 M-52 -6 L-40 -2 M52 -20 L40 -16 M52 -6 L40 -2" stroke="#2b4155" stroke-width="2"/>
+  </g>
+  <text x="178" y="352" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="3" fill="#4d6a80">ID 0x4D52</text>
+  <text x="178" y="374" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="2" fill="#33506a">SOLO OPS REGISTERED</text>
+
+  <text x="364" y="66" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="3" fill="#24d3ee">// UNIT DOSSIER</text>
+  <text x="974" y="66" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="3" fill="#4d6a80">TIER PRIME</text>
+  <path d="M364 82 H974" stroke="#1f3346"/>
+
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2" fill="#5b7a92">
+    <text x="364" y="119">DESIGNATION</text>
+    <text x="364" y="152">CLASS</text>
+    <text x="364" y="185">FACTION</text>
+    <text x="364" y="218">THEATRE</text>
+    <text x="364" y="251">DOCTRINE</text>
+    <text x="364" y="284">STATUS</text>
+  </g>
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#d8e8f6">
+    <text x="560" y="119">MOHSEN RAFIE</text>
+    <text x="560" y="152">SYSTEMS ENGINEER</text>
+    <text x="560" y="185">HOUSE RAFIE / SOLO OPS</text>
+    <text x="560" y="218">DESKTOP / WEB / AI</text>
+    <text x="560" y="251">EVIDENCE-FIRST</text>
+  </g>
+  <circle cx="565" cy="279" r="4" fill="#24d3ee"/>
+  <text x="580" y="284" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#24d3ee">OPERATIONAL</text>
+
+  <path d="M364 304 H974" stroke="#16232f"/>
+  <text x="364" y="324" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="2.5" fill="#3f5d75">// DOCTRINE PROFICIENCY - SELF-REPORTED TELEMETRY</text>
+
+  <g font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1.5" fill="#6b8399">
+    <text x="364" y="348">ARCHITECTURE</text>
+    <text x="676" y="348">INTERFACE / DESKTOP</text>
+    <text x="364" y="386">BACKEND SYSTEMS</text>
+    <text x="676" y="386">AI / AUTOMATION</text>
+  </g>
+  <g>
+    <rect x="364" y="354" width="250" height="7" fill="#101a23" stroke="#1e2f3f"/>
+    <rect x="364" y="354" width="230" height="7" fill="url(#emberD)"/>
+    <rect x="676" y="354" width="250" height="7" fill="#101a23" stroke="#1e2f3f"/>
+    <rect x="676" y="354" width="212" height="7" fill="url(#cyanD)"/>
+    <rect x="364" y="392" width="250" height="7" fill="#101a23" stroke="#1e2f3f"/>
+    <rect x="364" y="392" width="225" height="7" fill="url(#emberD)"/>
+    <rect x="676" y="392" width="250" height="7" fill="#101a23" stroke="#1e2f3f"/>
+    <rect x="676" y="392" width="205" height="7" fill="url(#cyanD)"/>
+  </g>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#8ea2b8">
+    <text x="632" y="361" text-anchor="end">92</text>
+    <text x="944" y="361" text-anchor="end">85</text>
+    <text x="632" y="399" text-anchor="end">90</text>
+    <text x="944" y="399" text-anchor="end">82</text>
+  </g>
+</svg>
