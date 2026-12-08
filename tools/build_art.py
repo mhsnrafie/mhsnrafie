@@ -646,10 +646,10 @@ def build_player_select():
     p.append(pixel_text(76, 102, "P1", 2, MAGENTA))
     p.append(pixel_text(344, 102, "READY", 2, GREEN, anchor="right",
                         css="blink"))
-    p.append(sprite(138, 136, HUMP, 9, HUNTER_COLORS))
-    p.append(pixel_text(210, 364, "HUNTER", 2, WHITE_DIM, anchor="center"))
-    p.append(pixel_text(210, 386, "LV 09", 2, CYAN, anchor="center"))
-    p.append(pixel_text(210, 408, "PRESS START", 2, GREEN, anchor="center",
+    p.append(sprite(138, 130, HUMP, 9, HUNTER_COLORS))
+    p.append(pixel_text(210, 356, "HUNTER", 2, WHITE_DIM, anchor="center"))
+    p.append(pixel_text(210, 378, "LV 09", 2, CYAN, anchor="center"))
+    p.append(pixel_text(210, 402, "PRESS START", 2, GREEN, anchor="center",
                         css="blink"))
 
     # fields
@@ -660,25 +660,25 @@ def build_player_select():
         ("DOCTRINE", "EVIDENCE-FIRST", GHOST),
         ("STATUS", "ONLINE", GREEN),
     ]
-    y = 110
+    y = 108
     for label, value, col in fields:
         p.append(pixel_text(392, y, label, 2, DIM))
         lx = 392 + text_width(label, 2) + 16
         vx = 952 - text_width(value, 2)
         p.append(dotted(lx, vx - 8, y + 7, "#2A2044", 2, 6))
         p.append(pixel_text(952, y, value, 2, col, anchor="right"))
-        y += 36
+        y += 35
 
     # attributes
-    p.append(dotted(392, 952, 306, "#241B3C", 3, 7))
-    p.append(pixel_text(392, 320, "ATTRIBUTES", 2, DIM2))
+    p.append(dotted(392, 952, 300, "#241B3C", 3, 7))
+    p.append(pixel_text(392, 312, "ATTRIBUTES", 2, DIM2))
     attrs = [
         ("ARCHITECTURE", 9, CYAN),
         ("BACKEND", 9, GREEN),
         ("INTERFACE", 8, YELLOW),
         ("AI OPS", 8, MAGENTA),
     ]
-    y = 344
+    y = 334
     for name, score, col in attrs:
         p.append(pixel_text(392, y, name, 2, WHITE_DIM))
         bx = 712
