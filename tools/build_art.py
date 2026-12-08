@@ -939,40 +939,6 @@ def build_divider():
                 "Pixel strip divider.", "".join(p))
 
 
-# ------------------------------------------------------- stage 3 heading ---
-
-
-def build_stage3():
-    W, H = 1000, 88
-    p = [rect(0, 0, W, H, SKY)]
-    p.append(rect(0, 0, W, 2, "#1E1735"))
-    p.append(rect(0, H - 2, W, 2, BEZEL))
-    box, bw = stage_box(24, 20, "STAGE 03", MAGENTA)
-    p.append(box)
-    p.append(pixel_text(bw + 46, 21, "BOSS FIGHTS", 4, GHOST))
-
-    # skull
-    skull = [
-        "....######....",
-        "..##########..",
-        ".############.",
-        ".############.",
-        ".###..##..###.",
-        ".###..##..###.",
-        ".###..##..###.",
-        ".############.",
-        "..###.##.###..",
-        "..##########..",
-        "...##.##.##...",
-        "....##.##.....",
-        "..............",
-    ]
-    p.append(sprite(880, 14, skull, 4, {"#": WHITE_DIM}))
-    p.append(rect(860, 74, 120, 2, MAGENTA, 0.5))
-    return save("stage3.svg", W, H, "Stage 3 - boss fights",
-                "Stage 3 heading with a pixel skull.", "".join(p))
-
-
 # -------------------------------------------------------------------- main ---
 
 
@@ -986,7 +952,6 @@ def main():
         build_continue(),
         build_gameover(),
         build_divider(),
-        build_stage3(),
     ]
     for path in made:
         print("wrote", os.path.relpath(path, os.path.join(HERE, "..")),

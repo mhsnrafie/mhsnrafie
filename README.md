@@ -2,11 +2,15 @@
   <img src="assets/hero.svg" width="100%" alt="Ghost Hunter II - an Atari 8-bit style attract screen reading MOHSEN RAFIE, ENGINEERING WARLORD"/>
 </div>
 
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt=""/>
+</div>
+
 <p align="center">
   <sub><b>HOW TO PLAY</b> // scroll down, read the dossier, open a channel. No lives required.</sub>
 </p>
 
-## ⬢ STAGE 01 // PLAYER SELECT
+## ▸ STAGE 01 // PLAYER SELECT
 
 <div align="center">
   <img src="assets/player-select.svg" width="100%" alt="Player select screen: hunter portrait, name, class, faction, doctrine and attribute meters"/>
@@ -40,7 +44,7 @@ PAUSE ...... coffee
 CHEAT ...... up up down down left right left right B A   (still works)
 ```
 
-## ⚙ STAGE 02 // INVENTORY
+## ▸ STAGE 02 // INVENTORY
 
 <div align="center">
   <img src="assets/inventory.svg" width="100%" alt="Five inventory cards: serpent, engine, vault, chip and oracle"/>
@@ -60,11 +64,7 @@ ORACLE    DeepSeek API · MCP servers · retrieval · context budgeting
 TOOLS     Git · GitHub CLI · Windows · unittest
 ```
 
-## ⬢ STAGE 03 // BOSS FIGHTS
-
-<div align="center">
-  <img src="assets/stage3.svg" width="100%" alt="Stage 3: boss fights"/>
-</div>
+## ▸ STAGE 03 // BOSS FIGHTS
 
 ```text
 [ BOSS 01 ] MOHSEN WEB GOD ENGINE                        OPERATIONAL
@@ -101,7 +101,7 @@ HP ░░░░░░░░░░░░░░░░░░░░░░░░░�
 > The next sector is uncharted. If you have a system that keeps falling over, or a
 > problem that deserves a proper audit trail, open a channel below.
 
-## ⚙ STAGE 04 // HIGH SCORES
+## ▸ STAGE 04 // HIGH SCORES
 
 <div align="center">
   <img src="assets/scores.svg" width="100%" alt="High score table of self-reported skill areas"/>
@@ -118,7 +118,7 @@ RANK  PLAYER              SCORE     SCORE IS SELF-REPORTED
 
 > The only leaderboard that matters is whether the thing still works after the next commit.
 
-## ✉ STAGE 05 // CONTINUE?
+## ▸ STAGE 05 // CONTINUE?
 
 <div align="center">
   <a href="https://github.com/mhsnrafie/mhsnrafie/issues/new">
@@ -133,13 +133,10 @@ RANK  PLAYER              SCORE     SCORE IS SELF-REPORTED
 </p>
 
 <p align="center">
-  <sub><b>CREDITS</b> // art: hand-written SVG · font: public-domain 8x8 · engine: <code>python tools/build_art.py</code></sub>
+  <sub><b>CREDITS</b> // homage to <i>Ghost Hunter II</i> and the Atari 8-bit era<br/>
+  art: hand-written SVG · font: public-domain 8x8 · engine: <code>python tools/build_art.py</code></sub>
 </p>
 
 <div align="center">
   <img src="assets/gameover.svg" width="100%" alt="Game over - thanks for playing"/>
-</div>
-
-<div align="center">
-  <img src="assets/divider.svg" width="100%" alt=""/>
 </div>
